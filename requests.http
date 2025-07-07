@@ -1,0 +1,86 @@
+# Variables
+@localhost = http://localhost:8081
+@api_version = v1
+
+### GET Request
+GET {{localhost}}/api/users
+
+###
+
+### POST Request with JSON Body
+POST {{localhost}}/api/users
+Content-Type: application/json
+
+{
+  "name": "John Doe",
+  "email": "john.doe@example.com"
+}
+
+###
+
+### PUT Request with JSON Body
+PUT {{localhost}}/api/users/1
+Content-Type: application/json
+
+{
+  "name": "Jane Doe",
+  "email": "jane.doe@example.com"
+}
+
+###
+
+### DELETE Request
+DELETE {{localhost}}/api/users/1
+
+###
+
+### GET Request with Query Parameters
+GET {{localhost}}/api/users?name=John&email=john.doe@example.com
+
+###
+
+### POST Request with Form Data
+POST {{localhost}}/api/users
+Content-Type: application/x-www-form-urlencoded
+
+name=John+Doe&email=john.doe%40example.com
+
+###
+
+### GET Request with Headers
+GET {{localhost}}/api/users
+Authorization: Bearer YOUR_API_KEY
+
+###
+
+### POST Request with File Upload
+POST {{localhost}}/api/users
+Content-Type: multipart/form-data; boundary=boundary
+
+--boundary
+Content-Disposition: form-data; name="file"; filename="example.txt"
+Content-Type: text/plain
+
+File contents
+--boundary--
+
+###
+
+### Login API
+POST {{localhost}}/auth/login
+Content-Type: application/json
+
+{
+  "username": "your_username",
+  "password": "your_password"
+}
+
+###
+
+### Health Check - Auth
+GET {{localhost}}/auth/health-check
+
+###
+
+### Health Check - Root
+GET {{localhost}}/health-check
