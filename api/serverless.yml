@@ -1,0 +1,16 @@
+org: your-org-name
+app: your-app-name
+service: your-service-name
+
+provider:
+  name: aws
+  runtime: nodejs18.x
+
+functions:
+  api:
+    handler: api/index.handler
+    events:
+      - http:
+          path: /
+          method: ANY
+          cors: true

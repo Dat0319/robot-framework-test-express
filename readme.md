@@ -47,3 +47,13 @@ cd api
 export NODE_TLS_REJECT_UNAUTHORIZED=0
 vercel
 ```
+
+## Run serverless
+
+```bash
+npm install -g serverless
+serverless --version
+
+serverless offline start --httpPort 8081
+
+```

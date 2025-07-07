@@ -2,10 +2,11 @@
   "name": "api",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
+  "main": "src/local.js",
   "scripts": {
-    "dev": "node -v && env-cmd -f .env nodemon src/index.js",
-    "start": "env-cmd -f .env node src/index.js",
+    "dev": "node -v && env-cmd -f .env nodemon src/local.js",
+    "pro": "node -v && env-cmd -f .env.production nodemon src/local.js",
+    "start": "env-cmd -f .env node src/local.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
