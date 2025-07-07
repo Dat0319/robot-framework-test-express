@@ -71,7 +71,7 @@ POST {{localhost}}/auth/login
 Content-Type: application/json
 
 {
-  "username": "your_username",
+  "email1": "your_username",
   "password": "your_password"
 }
 

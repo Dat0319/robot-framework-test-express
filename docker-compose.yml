@@ -7,7 +7,7 @@ services:
     environment:
       POSTGRES_DB: app
       POSTGRES_USER: user
-      POSTGRES_PASSWORD: pass
+      POSTGRES_PASSWORD: kXF7!xk9$T_LGk.
     ports:
       - "5432:5432"
     volumes:
@@ -21,7 +21,7 @@ services:
       DB_HOST: db
       DB_PORT: 5432
       DB_USER: user
-      DB_PASS: pass
+      DB_PASS: kXF7!xk9$T_LGk.
       DB_NAME: app
       JWT_SECRET: secret
     depends_on:

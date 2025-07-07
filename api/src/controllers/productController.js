@@ -1,4 +1,4 @@
-const { Product } = require('../models');
+const { Product } = require("../models");
 
 exports.createProduct = async (req, res) => {
   try {
@@ -11,21 +11,39 @@ exports.createProduct = async (req, res) => {
 };
 
 exports.getProduct = async (req, res) => {
-  const product = await Product.findOne({ where: { id: req.params.id, user_id: req.user.id } });
-  if (!product) return res.status(404).json({ error: 'Not found' });
-  res.json(product);
+  try {
+    const product = await Product.findOne({
+      where: { id: req.params.id, user_id: req.user.id },
+    });
+    if (!product) return res.status(404).json({ error: "Not found" });
+    res.json(product);
+  } catch (err) {
+    res.status(400).json({ error: err.message });
+  }
 };
 
 exports.updateProduct = async (req, res) => {
-  const product = await Product.findOne({ where: { id: req.params.id, user_id: req.user.id } });
-  if (!product) return res.status(404).json({ error: 'Not found' });
+  try {
+    const product = await Product.findOne({
+      where: { id: req.params.id, user_id: req.user.id },
+    });
+    if (!product) return res.status(404).json({ error: "Not found" });
 
-  await product.update(req.body);
-  res.json(product);
+    await product.update(req.body);
+    res.json(product);
+  } catch (err) {
+    res.status(400).json({ error: err.message });
+  }
 };
 
 exports.deleteProduct = async (req, res) => {
-  const deleted = await Product.destroy({ where: { id: req.params.id, user_id: req.user.id } });
-  if (!deleted) return res.status(404).json({ error: 'Not found' });
-  res.status(204).end();
+  try {
+    const deleted = await Product.destroy({
+      where: { id: req.params.id, user_id: req.user.id },
+    });
+    if (!deleted) return res.status(404).json({ error: "Not found" });
+    res.status(204).end();
+  } catch (err) {
+    res.status(400).json({ error: err.message });
+  }
 };
