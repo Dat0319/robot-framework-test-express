@@ -6,6 +6,8 @@ A modular and scalable REST API built with Express.js. Supports environment-base
 
 ## 📁 Project Structure
 
+```bash
+
 project-root/
 └── src
     └── api/ # Vercel serverless entry point (for Vercel deployment)
@@ -18,6 +20,7 @@ project-root/
         ├── index.js # Main Express app
         └── readme.md
 
+```
 ---
 
 ## ⚙️ Installation
