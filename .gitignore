@@ -26,3 +26,5 @@ __pycache__/
 **/node_modules
 **/node_modules/*
 */node_modules
+./.git/objects/0b/ffb7fe5f604e1e47aea89b9ace8704bf71a979
+./robot-api/cicd/google-chrome-stable_94.0.4606.54_amd64.deb
