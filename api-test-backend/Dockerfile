@@ -4,19 +4,24 @@ FROM node:18-alpine
 WORKDIR /app
 
 # Use a more stable mirror (Aliyun or TUNA)
-RUN sed -i 's/dl-cdn.alpinelinux.org/mirrors.aliyun.com/g' /etc/apk/repositories
+# RUN sed -i 's/mirrors.aliyun.com/dl-cdn.alpinelinux.org/g' /etc/apk/repositories && \
+#     apk update && \
+#     apk add --no-cache ca-certificates && \
+#     update-ca-certificates
 
 # Install CA certificates and update them
-RUN apk update && apk add --no-cache ca-certificates && update-ca-certificates
+# RUN apk add --no-cache ca-certificates && \
+#     update-ca-certificates && \
+#     apk update
 
 # Install system dependencies (no --allow-untrusted!)
-RUN apk add --no-cache python3 make g++ postgresql-client
+# RUN apk add --no-cache python3 make g++ postgresql-client
 
 # Copy package files
 COPY package*.json ./
 
 # Install dependencies
-RUN npm ci --only=production
+RUN npm i
 
 # Copy application code
 COPY . .
