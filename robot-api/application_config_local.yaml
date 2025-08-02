@@ -1,0 +1,16 @@
+# Config test api
+host: localhost
+port: 8081
+protocol: http
+context_root: api-gateway
+api_version: 1.0
+
+# Config connect to database
+db_host: localhost
+db_port: 3306
+db_user: root
+db_pass: TestCaseDemo@471
+
+# Account system
+admin1_account: admin
+admin1_password: Welcome1

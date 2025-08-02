@@ -1,0 +1,10 @@
+{
+  "jenkins_url": "https://jenkins-dev.cloudcpo.net",
+  "jenkins_user_name": "admin",
+  "jenkins_password": "R371m1WjZSQLXTjv",
+  "test_job_name": "DEV-cpovn-Run-Pabot",
+  "telegram_chat_id": -221056919,
+  "telegram_token": "926444182:AAG4Fy2wk03RnaFabbcRDzOQmWmwlyyjDUY",
+  "robot_job_name": "DEV-cpovn-Run-Pabot",
+  "web_hook_teams": "https://vingroupjsc.webhook.office.com/webhookb2/db448b83-d2a7-43be-9913-9530409cddec@ed6a2939-d153-4f92-94f8-3d790d96c9f8/IncomingWebhook/a417fbb2ccd74e0590a5a7ec307e838b/85bcc674-edfd-408e-a828-c1d7cc374ee0"
+}

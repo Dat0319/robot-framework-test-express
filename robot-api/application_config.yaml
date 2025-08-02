@@ -1,0 +1,17 @@
+# Config test api
+host: ad.johnremotedev.com
+port: 443
+protocol: https
+context_root: api-gateway
+api_version: 1.0
+scooter_id: 1api doc
+
+# Config connect to database
+db_host: johnremotedev.com
+db_port: 3306
+db_user: root
+db_pass: TestCaseDemo@471
+
+# Account system
+admin1_account: robot_admin
+admin1_password: Welcome1
